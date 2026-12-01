@@ -1,0 +1,22 @@
+{
+  "name": "neo-neonatal-lms",
+  "version": "1.0.0",
+  "description": "Neonatal Nursing Learning Management System",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for vanilla JS project'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "lms",
+    "neonatal",
+    "nursing",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "devDependencies": {}
+}
